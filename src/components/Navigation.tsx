@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
+import ThemeToggle from "./ThemeToggle";
 
 const Navigation = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -55,6 +56,7 @@ const Navigation = () => {
                 {link.label}
               </button>
             ))}
+            <ThemeToggle />
           </div>
 
           {/* Mobile Menu Button */}
@@ -80,6 +82,9 @@ const Navigation = () => {
                 {link.label}
               </button>
             ))}
+            <div className="px-4 py-2">
+              <ThemeToggle />
+            </div>
           </div>
         )}
       </div>

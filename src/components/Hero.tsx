@@ -12,7 +12,7 @@ const Hero = () => {
           </Badge>
           
           <h1 className="text-5xl md:text-7xl font-bold tracking-tight">
-            John T. <span className="gradient-text">Doe</span>
+            Bhargav T. <span className="gradient-text">Nallapu</span>
           </h1>
           
           <p className="text-xl md:text-2xl text-muted-foreground max-w-2xl mx-auto font-light">

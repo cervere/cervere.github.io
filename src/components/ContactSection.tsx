@@ -19,7 +19,7 @@ const ContactSection = () => {
               <div className="space-y-4">
                 <div className="flex items-center gap-3 text-muted-foreground">
                   <Mail className="h-5 w-5 text-primary" />
-                  <span>John.doe@gmail.com</span>
+                  <span>Bhargav.Nallapu@gmail.com</span>
                 </div>
                 
                 <div className="flex items-center gap-3 text-muted-foreground">
@@ -55,7 +55,7 @@ const ContactSection = () => {
         </Card>
 
         <div className="mt-12 text-center text-sm text-muted-foreground">
-          <p>© 2025 John T. Doe. All rights reserved.</p>
+          <p>© 2025 Bhargav T. Nallapu. All rights reserved.</p>
         </div>
       </div>
     </section>

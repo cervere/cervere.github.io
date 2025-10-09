@@ -6,31 +6,31 @@ const firstAuthorPublications = [
   {
     title: "A Machine Learning Approach to Predict Cognitive Decline in Alzheimer Disease Clinical Trials",
     journal: "Neurology, 2025",
-    authors: "Doe, B.T., et al.",
+    authors: "Nallapu, B.T., et al.",
     impact: "Demonstrates potential to enrich AD trial design through selective inclusion criteria based on expected cognitive decline.",
   },
   {
     title: "Plasma biomarkers as predictors of progression to dementia in individuals with mild cognitive impairment",
     journal: "Journal of Alzheimer's Disease, 2024",
-    authors: "Doe, B.T., et al.",
+    authors: "Nallapu, B.T., et al.",
     impact: "Shows blood plasma biomarkers can predict MCI-to-dementia progression and improve MRI/CSF predictive ability.",
   },
   {
     title: "Discovering Subtypes with Imaging Signatures in the Motoric Cognitive Risk Syndrome",
     journal: "Alzheimer's & Dementia (in revision), 2024",
-    authors: "Doe, B.T., et al.",
+    authors: "Nallapu, B.T., et al.",
     impact: "Data-driven approach to dementia at-risk stratification using structural MRI heterogeneity analysis.",
   },
   {
     title: "Association of Alcohol Consumption with cognition in older population: the A4 study",
     journal: "Journal of Alzheimer's Disease, 2023",
-    authors: "Doe, B.T., et al.",
+    authors: "Nallapu, B.T., et al.",
     impact: "Investigated alcohol-cognition association independent of amyloid-β pathology in older adults.",
   },
   {
     title: "Interacting roles of lateral and medial Orbitofrontal cortex in decision-making and learning",
     journal: "bioRxiv, 2019",
-    authors: "Doe, B.T., & Alexandre, F.",
+    authors: "Nallapu, B.T., & Alexandre, F.",
     impact: "Computational model replicating OFC lesion effects, revealing complex temporal dynamics in decision networks.",
   },
 ];

@@ -42,7 +42,7 @@ const Navigation = () => {
             onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
             className="text-xl font-bold gradient-text cursor-pointer"
           >
-            JTD
+           BTN 
           </button>
 
           {/* Desktop Navigation */}

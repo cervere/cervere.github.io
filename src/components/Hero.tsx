@@ -1,6 +1,7 @@
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Github, Mail, GraduationCap } from "lucide-react";
+import { personalLinks, getEmailLink } from "@/lib/personalLinks";
 
 const Hero = () => {
   return (
@@ -12,7 +13,7 @@ const Hero = () => {
           </Badge>
           
           <h1 className="text-5xl md:text-7xl font-bold tracking-tight">
-            Bhargav T. <span className="gradient-text">Nallapu</span>
+            {personalLinks.name.split(' ').slice(0, -1).join(' ')} <span className="gradient-text">{personalLinks.name.split(' ').slice(-1)}</span>
           </h1>
           
           <p className="text-xl md:text-2xl text-muted-foreground max-w-2xl mx-auto font-light">
@@ -22,25 +23,31 @@ const Hero = () => {
         </div>
 
         <div className="flex flex-wrap gap-4 justify-center items-center pt-6">
-          <Button size="lg" className="gradient-hero text-white border-0 shadow-medium hover:shadow-lg transition-smooth">
-            <Mail className="mr-2 h-5 w-5" />
-            Get in Touch
+          <Button size="lg" className="gradient-hero text-white border-0 shadow-medium hover:shadow-lg transition-smooth" asChild>
+            <a href={getEmailLink("Let's Connect", "Hi Bhargav,\n\nI'd like to get in touch regarding...")}>
+              <Mail className="mr-2 h-5 w-5" />
+              Get in Touch
+            </a>
           </Button>
           
-          <Button size="lg" variant="outline" className="border-2 hover:bg-muted transition-smooth">
-            <Github className="mr-2 h-5 w-5" />
-            View Projects
+          <Button size="lg" variant="outline" className="border-2 hover:bg-muted transition-smooth" asChild>
+            <a href={personalLinks.github} target="_blank" rel="noopener noreferrer">
+              <Github className="mr-2 h-5 w-5" />
+              View Projects
+            </a>
           </Button>
           
-          <Button size="lg" variant="outline" className="border-2 hover:bg-muted transition-smooth">
-            <GraduationCap className="mr-2 h-5 w-5" />
-            Publications
+          <Button size="lg" variant="outline" className="border-2 hover:bg-muted transition-smooth" asChild>
+            <a href={personalLinks.googleScholar} target="_blank" rel="noopener noreferrer">
+              <GraduationCap className="mr-2 h-5 w-5" />
+              Publications
+            </a>
           </Button>
         </div>
 
         <div className="pt-8 text-sm text-muted-foreground space-y-1">
-          <p>PhD in Computer Science • Postdoctoral Researcher</p>
-          <p>Amsterdam, The Netherlands</p>
+          <p>{personalLinks.description}</p>
+          <p>{personalLinks.location}</p>
         </div>
       </div>
     </section>

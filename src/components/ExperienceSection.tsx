@@ -64,8 +64,8 @@ const researchExperience = [
     description: "Behavioral neuroscience of decision making and reinforcement learning with focus on basal ganglia modeling.",
   },
   {
-    role: "MSc by Research",
-    institution: "IIIT Hyderabad",
+    role: "M.S. by Research",
+    institution: "International Institute of Information Technology (IIIT) Hyderabad",
     period: "Aug 2014 - Aug 2016",
     focus: "Machine Learning & Cognitive Science",
     description: "Research in computational modeling and artificial intelligence.",
@@ -86,11 +86,11 @@ const ExperienceSection = () => {
         <Tabs defaultValue="industry" className="w-full">
           <TabsList className="grid w-full max-w-md mx-auto grid-cols-2 mb-8">
             <TabsTrigger value="industry" className="text-base">
-              <Briefcase className="mr-2 h-4 w-4" />
+              <Briefcase className="m-2 h-4 w-4" />
               Industry
             </TabsTrigger>
             <TabsTrigger value="research" className="text-base">
-              <FlaskConical className="mr-2 h-4 w-4" />
+              <FlaskConical className="m-2 h-4 w-4" />
               Research
             </TabsTrigger>
           </TabsList>
